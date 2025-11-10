@@ -1,0 +1,77 @@
+/* Section without white background */
+.symptom-section {
+   margin: 2rem auto;
+   text-align: center;
+   padding: 1rem;
+   background: transparent;
+   /* ✅ No box */
+   max-width: 700px;
+}
+
+.title {
+   font-size: 2rem;
+   font-weight: bold;
+   color: white;
+   margin-bottom: 0.5rem;
+}
+
+.subtitle {
+   font-size: 1.2rem;
+   font-weight: bold;
+   color: white;
+   margin: 1rem 0;
+}
+
+/* Input field */
+.symptom-input {
+   width: 100%;
+   padding: 12px;
+   border-radius: 10px;
+   border: 1px solid #ccc;
+   font-size: 1rem;
+   outline: none;
+   margin-bottom: 1rem;
+}
+
+/* Tag buttons */
+.symptom-tags {
+   display: flex;
+   justify-content: center;
+   gap: 10px;
+   flex-wrap: wrap;
+}
+
+.symptom-tags button {
+   background: #e9f0fb;
+   border: none;
+   padding: 10px 18px;
+   border-radius: 20px;
+   cursor: pointer;
+   font-size: 0.9rem;
+   transition: background 0.3s;
+}
+
+.symptom-tags button:hover {
+   background: #d1e0f6;
+}
+
+.input-wrapper {
+   position: relative;
+   width: 100%;
+}
+
+.symptom-input {
+   width: 100%;
+   border-radius: 10px;
+   border: 1px solid #ccc;
+   font-size: 1rem;
+   outline: none;
+   margin-bottom: 1rem;
+   box-sizing: border-box;
+}
+
+.input-wrapper .input-spinner {
+   position: absolute;
+   right: 12px;
+   margin-top: 10px;
+}

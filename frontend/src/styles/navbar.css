@@ -1,0 +1,43 @@
+.navbar {
+   background: transparent;
+   color: white;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 15px 30px;
+}
+
+.navbar-left {
+   display: flex;
+   align-items: center;
+   gap: 10px;
+}
+
+.logo {
+   width: 50px;
+   height: 50px;
+}
+
+.brand {
+   font-weight: bold;
+   font-size: 20px;
+}
+
+.navbar-right a,
+.navbar-right .link-button {
+   color: white;
+   margin-left: 20px;
+   text-decoration: none;
+   font-weight: 500;
+   background: none;
+   border: none;
+   font-size: inherit;
+   font-family: inherit;
+   cursor: pointer;
+   padding: 0;
+}
+
+.navbar-right a:hover,
+.navbar-right .link-button:hover {
+   text-decoration: underline;
+}
